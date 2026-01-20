@@ -1,0 +1,123 @@
+{
+  "name": "Kürşat Akpınar",
+  "title": "Full Stack Developer",
+  "hero": {
+    "greeting": "Merhaba! 👋",
+    "intro": "Ben Kürşat. Frontend ve Backend teknolojileriyle web uygulamaları geliştiriyorum.",
+    "description": "Modern web teknolojileri ile kullanıcı dostu, performanslı ve ölçeklenebilir uygulamalar geliştirmeye tutkuyla bağlıyım.",
+    "cta": "Projelerimi İncele",
+    "hireMeBtn": "Beni İşe Al"
+  },
+  "navbar": {
+    "skills": "Yetenekler",
+    "projects": "Projeler",
+    "contact": "İletişim",
+    "hireMe": "Beni İşe Al"
+  },
+  "skills": {
+    "title": "Yetenekler",
+    "list": [
+      {
+        "name": "JavaScript",
+        "icon": "js",
+        "description": "Modern ES6+ JavaScript ile dinamik web uygulamaları geliştirme"
+      },
+      {
+        "name": "React",
+        "icon": "react",
+        "description": "Component tabanlı, ölçeklenebilir kullanıcı arayüzleri oluşturma"
+      },
+      {
+        "name": "Node.js",
+        "icon": "node",
+        "description": "Sunucu taraflı uygulamalar ve RESTful API geliştirme"
+      },
+      {
+        "name": "Tailwind CSS",
+        "icon": "tailwind",
+        "description": "Utility-first yaklaşımıyla hızlı ve responsive tasarımlar"
+      },
+      {
+        "name": "Git",
+        "icon": "git",
+        "description": "Versiyon kontrolü ve ekip içi işbirliği"
+      },
+      {
+        "name": "SQL",
+        "icon": "sql",
+        "description": "Veritabanı tasarımı ve veri yönetimi"
+      },
+      {
+        "name": "PHP",
+        "icon": "php",
+        "description": "Sunucu taraflı web geliştirme ve dinamik web siteleri"
+      },
+      {
+        "name": "HTML",
+        "icon": "html",
+        "description": "Semantik ve erişilebilir web sayfaları oluşturma"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projeler",
+    "description": "Geliştirdiğim bazı projeler",
+    "list": [
+      {
+        "id": 1,
+        "title": "E-Commerce",
+        "description": "React ile geliştirilmiş modern e-ticaret uygulaması. Ürün listeleme, sepet yönetimi ve kullanıcı arayüzü içerir.",
+        "image": "https://picsum.photos/600/400?random=1",
+        "tags": ["React", "JavaScript", "CSS"],
+        "github": "https://github.com/kursatakpnr/E-Commerce",
+        "live": "https://github.com/kursatakpnr/E-Commerce"
+      },
+      {
+        "id": 2,
+        "title": "Pizza Sipariş Uygulaması",
+        "description": "React ile geliştirilmiş pizza sipariş uygulaması. Özelleştirilebilir pizza seçenekleri ve sipariş formu içerir.",
+        "image": "https://picsum.photos/600/400?random=2",
+        "tags": ["React", "JavaScript", "Tailwind CSS"],
+        "github": "https://github.com/kursatakpnr/fsweb-s8-challenge-pizza",
+        "live": "https://github.com/kursatakpnr/fsweb-s8-challenge-pizza"
+      },
+      {
+        "id": 3,
+        "title": "Pizza Web Sitesi (HTML)",
+        "description": "Saf HTML ve CSS ile geliştirilmiş pizza restoranı web sitesi. Responsive tasarım ve modern arayüz.",
+        "image": "https://picsum.photos/600/400?random=3",
+        "tags": ["HTML", "CSS", "Responsive"],
+        "github": "https://github.com/kursatakpnr/fsweb-s4-bonus-challenge-html-pizza",
+        "live": "https://github.com/kursatakpnr/fsweb-s4-bonus-challenge-html-pizza"
+      }
+    ],
+    "viewAll": "Tüm Projeleri Gör",
+    "viewCode": "Kodu Gör",
+    "viewLive": "Canlı Demo"
+  },
+  "contact": {
+    "title": "İletişime Geç",
+    "description": "Bir proje fikriniz mi var? Birlikte çalışmak ister misiniz? Bana ulaşın!",
+    "form": {
+      "name": "Adınız",
+      "email": "E-posta Adresiniz",
+      "message": "Mesajınız",
+      "submit": "Gönder",
+      "sending": "Gönderiliyor...",
+      "success": "Mesajınız başarıyla gönderildi!",
+      "error": "Bir hata oluştu. Lütfen tekrar deneyin."
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 Kürşat Akpınar. Tüm hakları saklıdır.",
+    "madeWith": "❤️ ile React kullanılarak yapıldı"
+  },
+  "theme": {
+    "light": "Açık Tema",
+    "dark": "Koyu Tema"
+  },
+  "language": {
+    "tr": "Türkçe",
+    "en": "English"
+  }
+}
