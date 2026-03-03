@@ -1,123 +1,266 @@
 {
   "name": "Kürşat Akpınar",
-  "title": "Full Stack Developer",
+  "title": "Yazılım Mühendisi",
   "hero": {
-    "greeting": "Merhaba! 👋",
-    "intro": "Ben Kürşat. Frontend ve Backend teknolojileriyle web uygulamaları geliştiriyorum.",
-    "description": "Modern web teknolojileri ile kullanıcı dostu, performanslı ve ölçeklenebilir uygulamalar geliştirmeye tutkuyla bağlıyım.",
-    "cta": "Projelerimi İncele",
-    "hireMeBtn": "Beni İşe Al"
-  },
-  "navbar": {
-    "skills": "Yetenekler",
-    "projects": "Projeler",
-    "contact": "İletişim",
-    "hireMe": "Beni İşe Al"
-  },
-  "skills": {
-    "title": "Yetenekler",
-    "list": [
+    "greeting": "Merhaba, ben",
+    "headline": "Gerçekten çalışan full-stack çözümler üretiyorum.",
+    "description": "Şu anda MTK Bilişim'de Teknik Çözüm Mühendisi olarak çalışıyorum. Geliştirme ekibi ile IQCLINIC kullanan 100+ klinik arasında köprü görevi görüyorum. Java, Spring Boot, React ve SQL ile karmaşık sorunları temiz koda dönüştürüyorum.",
+    "cta": "Projeleri Gör",
+    "contactBtn": "İletişime Geç",
+    "status": "Fırsatlara açık",
+    "location": "Mersin, Türkiye",
+    "stats": [
       {
-        "name": "JavaScript",
-        "icon": "js",
-        "description": "Modern ES6+ JavaScript ile dinamik web uygulamaları geliştirme"
+        "value": "2+",
+        "label": "Yıl Deneyim"
       },
       {
-        "name": "React",
-        "icon": "react",
-        "description": "Component tabanlı, ölçeklenebilir kullanıcı arayüzleri oluşturma"
+        "value": "78+",
+        "label": "Proje"
       },
       {
-        "name": "Node.js",
-        "icon": "node",
-        "description": "Sunucu taraflı uygulamalar ve RESTful API geliştirme"
-      },
-      {
-        "name": "Tailwind CSS",
-        "icon": "tailwind",
-        "description": "Utility-first yaklaşımıyla hızlı ve responsive tasarımlar"
-      },
-      {
-        "name": "Git",
-        "icon": "git",
-        "description": "Versiyon kontrolü ve ekip içi işbirliği"
-      },
-      {
-        "name": "SQL",
-        "icon": "sql",
-        "description": "Veritabanı tasarımı ve veri yönetimi"
-      },
-      {
-        "name": "PHP",
-        "icon": "php",
-        "description": "Sunucu taraflı web geliştirme ve dinamik web siteleri"
-      },
-      {
-        "name": "HTML",
-        "icon": "html",
-        "description": "Semantik ve erişilebilir web sayfaları oluşturma"
+        "value": "960s",
+        "label": "Eğitim Saati"
       }
     ]
   },
+  "navbar": {
+    "about": "Hakkımda",
+    "skills": "Yetenekler",
+    "projects": "Projeler",
+    "contact": "İletişim",
+    "hireMe": "Konuşalım"
+  },
+  "about": {
+    "title": "Hakkımda",
+    "subtitle": "Şimdiye Kadarki Yolculuğum",
+    "bio": [
+      "Hem sürekli öğrenmeye hem de üretmeye odaklı bir Bilgisayar Mühendisiyim. Sektöre MTK Bilişim'de yaptığım stajla adım attım ve bu süreç kısa sürede tam zamanlı bir role dönüştü.",
+      "Çalışma hayatımla eş zamanlı olarak, kendimi daha da geliştirmek için 960 saatlik Workintech Full-Stack programını tamamladım. Bu yoğun tempo bana hem ciddi bir çalışma disiplini kattı hem de Java, Spring Boot, React ve SQL gibi teknolojilerde pratik deneyim kazandırdı.",
+      "Şu anda IQCLINIC'te Teknik Çözümler Mühendisi olarak görev alıyorum. Burada teknik altyapımı karmaşık sorunları çözmek ve müşterilerimizin yazılım süreçlerini kolaylaştırmak için kullanıyorum."
+    ],
+    "experience": {
+      "title": "Deneyim",
+      "company": "MTK Bilişim",
+      "companyPeriod": "Haz 2023 — Devam",
+      "items": [
+        {
+          "role": "Teknik Çözüm Mühendisi",
+          "period": "Oca 2025 — Devam",
+          "description": "IQCLINIC otomasyon yazılımını kullanan 100+ klinik ile geliştirme ekibi arasında birincil teknik köprü görevi görüyorum. SQL sorguları, kod düzeyinde analiz ve sistem logları ile karmaşık sorunları teşhis ediyorum. Müşteri geri bildirimlerini uygulanabilir teknik iyileştirmelere dönüştürüyorum."
+        },
+        {
+          "role": "Full Stack Geliştirici",
+          "period": "Eyl 2023 — Oca 2025",
+          "description": "Sıfırdan özel Admin Paneli (PHP/MySQL) geliştirdim. Frontend geliştirme yaşam döngüsünün tamamına katkıda bulundum. Dahili araçları ve dashboard'ları sürdürdüm ve iyileştirdim."
+        },
+        {
+          "role": "Yazılım Mühendisi Stajyeri",
+          "period": "Haz 2023 — Eyl 2023",
+          "description": "JavaScript, HTML ve CSS kullanarak web uygulamaları geliştirdim. Güçlü öğrenme yeteneği ve takım çalışması sergileyerek üç ay içinde tam zamanlı iş teklifi aldım."
+        }
+      ]
+    },
+    "education": {
+      "title": "Eğitim",
+      "items": [
+        {
+          "degree": "Full Stack Web Geliştirme",
+          "school": "Workintech",
+          "period": "2025 — 2026",
+          "detail": "6 ay yoğun · 960 saat · 78 proje"
+        },
+        {
+          "degree": "Bilgisayar Mühendisliği",
+          "school": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi",
+          "period": "2019 — 2024",
+          "detail": "Lisans Derecesi"
+        }
+      ]
+    },
+    "certificates": [
+      "Front End Development — Workintech",
+      "Full Stack Development — Workintech",
+      "Responsive Web Design — Udemy"
+    ],
+    "languages": [
+      {
+        "lang": "Türkçe",
+        "level": "Ana Dil"
+      },
+      {
+        "lang": "İngilizce",
+        "level": "İleri"
+      },
+      {
+        "lang": "Almanca",
+        "level": "Başlangıç"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Teknoloji Yığını",
+    "subtitle": "Geliştirme için kullandığım teknolojiler.",
+    "categories": {
+      "frontend": {
+        "label": "Frontend",
+        "items": [
+          "JavaScript",
+          "React.js",
+          "Hooks",
+          "Context API",
+          "Redux",
+          "Axios",
+          "HTML",
+          "CSS",
+          "Tailwind CSS"
+        ]
+      },
+      "backend": {
+        "label": "Backend",
+        "items": [
+          "Java",
+          "OOP",
+          "Spring Core",
+          "Spring Boot",
+          "Spring Data JPA",
+          "Spring Security",
+          "Maven",
+          "Design Patterns",
+          ".NET",
+          "PHP",
+          "Python"
+        ]
+      },
+      "database": {
+        "label": "Veritabanı",
+        "items": [
+          "SQL",
+          "PostgreSQL",
+          "MySQL"
+        ]
+      },
+      "testing": {
+        "label": "Test",
+        "items": [
+          "JUnit",
+          "Mockito",
+          "Jest",
+          "Cypress",
+          "Yup"
+        ]
+      },
+      "tools": {
+        "label": "Araçlar ve Diğer",
+        "items": [
+          "Git",
+          "Figma",
+          "Deployment",
+          "Problem Çözme",
+          "Algoritmalar",
+          "Veri Yapıları",
+          "Debugging",
+          "Adobe Photoshop"
+        ]
+      }
+    }
+  },
   "projects": {
     "title": "Projeler",
-    "description": "Geliştirdiğim bazı projeler",
+    "subtitle": "Geliştirip yayınladığım projeler.",
     "list": [
       {
         "id": 1,
-        "title": "E-Commerce",
-        "description": "React ile geliştirilmiş modern e-ticaret uygulaması. Ürün listeleme, sepet yönetimi ve kullanıcı arayüzü içerir.",
-        "image": "https://picsum.photos/600/400?random=1",
-        "tags": ["React", "JavaScript", "CSS"],
-        "github": "https://github.com/kursatakpnr/E-Commerce",
-        "live": "https://github.com/kursatakpnr/E-Commerce"
+        "title": "The Health Store Turkey",
+        "role": "Full Stack Geliştirici",
+        "description": "Sıfırdan geliştirilen kapsamlı bir sağlık ürünleri e-ticaret platformu. PHP ve MySQL backend ile ürün kataloğu, admin paneli ve sipariş yönetimi özellikleri içerir.",
+        "tags": [
+          "PHP",
+          "MySQL",
+          "JavaScript",
+          "HTML/CSS"
+        ],
+        "github": null,
+        "live": "https://www.thehealthstoreturkey.com/tr/",
+        "highlight": "Admin panelli tam e-ticaret platformu"
       },
       {
         "id": 2,
-        "title": "Pizza Sipariş Uygulaması",
-        "description": "React ile geliştirilmiş pizza sipariş uygulaması. Özelleştirilebilir pizza seçenekleri ve sipariş formu içerir.",
-        "image": "https://picsum.photos/600/400?random=2",
-        "tags": ["React", "JavaScript", "Tailwind CSS"],
-        "github": "https://github.com/kursatakpnr/fsweb-s8-challenge-pizza",
-        "live": "https://github.com/kursatakpnr/fsweb-s8-challenge-pizza"
+        "title": "E-Ticaret Web Sitesi",
+        "role": "Front-End Geliştirici",
+        "description": "React ile oluşturulan ve Spring Boot backend API'ye bağlanan modern e-ticaret frontend'i. Ürün filtreleme, sepet yönetimi, responsive tasarım ve Redux ile state yönetimi içerir.",
+        "tags": [
+          "React",
+          "Spring Boot",
+          "Redux",
+          "Axios",
+          "Tailwind CSS"
+        ],
+        "github": "https://github.com/kursatakpnr/E-Commerce",
+        "live": "#",
+        "highlight": "React + Spring Boot full-stack entegrasyonu"
       },
       {
         "id": 3,
-        "title": "Pizza Web Sitesi (HTML)",
-        "description": "Saf HTML ve CSS ile geliştirilmiş pizza restoranı web sitesi. Responsive tasarım ve modern arayüz.",
-        "image": "https://picsum.photos/600/400?random=3",
-        "tags": ["HTML", "CSS", "Responsive"],
-        "github": "https://github.com/kursatakpnr/fsweb-s4-bonus-challenge-html-pizza",
-        "live": "https://github.com/kursatakpnr/fsweb-s4-bonus-challenge-html-pizza"
+        "title": "Twitter Clone",
+        "role": "Full Stack Geliştirici",
+        "description": "Twitter'ın temel özelliklerini barındıran bir klon projesi. Tweet paylaşma, beğenme, takip sistemi ve kullanıcı profilleri gibi özellikler içerir.",
+        "tags": [
+          "React",
+          "Redux",
+          "Tailwind CSS",
+          "Axios"
+        ],
+        "github": "https://github.com/kursatakpnr/twitter-clone",
+        "live": "#",
+        "highlight": "Twitter benzeri sosyal medya platformu"
+      },
+      {
+        "id": 4,
+        "title": "Kişisel Portfolyo",
+        "role": "Full Stack Geliştirici",
+        "description": "Şu anda baktığınız site. React ve Vite ile oluşturulan yaratıcı portfolyo, karanlık/aydınlık mod, iki dil desteği ve iletişim formu içerir.",
+        "tags": [
+          "React",
+          "Vite",
+          "Tailwind CSS",
+          "Context API"
+        ],
+        "github": "https://github.com/kursatakpnr/FSWeb-Frontend-Challenge",
+        "live": "#",
+        "highlight": "Karanlık mod + TR/EN dil değiştirme"
       }
     ],
-    "viewAll": "Tüm Projeleri Gör",
-    "viewCode": "Kodu Gör",
+    "viewCode": "Kaynak Kod",
     "viewLive": "Canlı Demo"
   },
   "contact": {
-    "title": "İletişime Geç",
-    "description": "Bir proje fikriniz mi var? Birlikte çalışmak ister misiniz? Bana ulaşın!",
+    "title": "İletişime Geçin",
+    "subtitle": "Bir proje fikriniz, iş fırsatınız veya sadece merhaba demek mi istiyorsunuz?",
+    "email": "akpinarkursat@outlook.com",
+    "phone": "+90 552 535 33 04",
+    "location": "Mersin, Türkiye",
     "form": {
       "name": "Adınız",
       "email": "E-posta Adresiniz",
-      "message": "Mesajınız",
-      "submit": "Gönder",
+      "message": "Aklınızda ne var?",
+      "submit": "Mesaj Gönder",
       "sending": "Gönderiliyor...",
-      "success": "Mesajınız başarıyla gönderildi!",
-      "error": "Bir hata oluştu. Lütfen tekrar deneyin."
+      "success": "Mesaj gönderildi! En kısa sürede dönüş yapacağım.",
+      "error": "Bir şeyler ters gitti. Lütfen tekrar deneyin."
     }
   },
   "footer": {
-    "copyright": "© 2026 Kürşat Akpınar. Tüm hakları saklıdır.",
-    "madeWith": "❤️ ile React kullanılarak yapıldı"
+    "copyright": "© 2025 Kürşat Akpınar",
+    "tagline": "React + Tailwind CSS ile geliştirildi",
+    "madeWith": "Mersin'de özenle tasarlandı"
   },
   "theme": {
-    "light": "Açık Tema",
-    "dark": "Koyu Tema"
+    "light": "Açık",
+    "dark": "Koyu"
   },
   "language": {
-    "tr": "Türkçe",
-    "en": "English"
+    "tr": "TR",
+    "en": "EN"
   }
 }

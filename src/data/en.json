@@ -1,123 +1,266 @@
 {
   "name": "Kürşat Akpınar",
-  "title": "Full Stack Developer",
+  "title": "Software Engineer",
   "hero": {
-    "greeting": "Hello! 👋",
-    "intro": "I'm Kürşat. I develop web applications with Frontend and Backend technologies.",
-    "description": "I'm passionate about developing user-friendly, high-performance, and scalable applications with modern web technologies.",
-    "cta": "View My Projects",
-    "hireMeBtn": "Hire Me"
-  },
-  "navbar": {
-    "skills": "Skills",
-    "projects": "Projects",
-    "contact": "Contact",
-    "hireMe": "Hire Me"
-  },
-  "skills": {
-    "title": "Skills",
-    "list": [
+    "greeting": "Hello, I am",
+    "headline": "I engineer full-stack solutions that actually work.",
+    "description": "Currently a Technical Solutions Engineer at MTK Bilişim, I bridge the gap between dev teams and 100+ healthcare clinics running IQCLINIC. I turn complex problems into clean code with Java, Spring Boot, React, and SQL.",
+    "cta": "View Projects",
+    "contactBtn": "Contact Me",
+    "status": "Open to opportunities",
+    "location": "Mersin, Turkey",
+    "stats": [
       {
-        "name": "JavaScript",
-        "icon": "js",
-        "description": "Building dynamic web applications with modern ES6+ JavaScript"
+        "value": "2+",
+        "label": "Years Experience"
       },
       {
-        "name": "React",
-        "icon": "react",
-        "description": "Creating component-based, scalable user interfaces"
+        "value": "78+",
+        "label": "Projects Built"
       },
       {
-        "name": "Node.js",
-        "icon": "node",
-        "description": "Server-side applications and RESTful API development"
-      },
-      {
-        "name": "Tailwind CSS",
-        "icon": "tailwind",
-        "description": "Fast and responsive designs with utility-first approach"
-      },
-      {
-        "name": "Git",
-        "icon": "git",
-        "description": "Version control and team collaboration"
-      },
-      {
-        "name": "SQL",
-        "icon": "sql",
-        "description": "Database design and data management"
-      },
-      {
-        "name": "PHP",
-        "icon": "php",
-        "description": "Server-side web development and dynamic websites"
-      },
-      {
-        "name": "HTML",
-        "icon": "html",
-        "description": "Creating semantic and accessible web pages"
+        "value": "960h",
+        "label": "Training Completed"
       }
     ]
   },
+  "navbar": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact",
+    "hireMe": "Let's Talk"
+  },
+  "about": {
+    "title": "About",
+    "subtitle": "My Journey So Far",
+    "bio": [
+      "I am a Software Engineer dedicated to technical excellence. My professional journey began with a successful internship at MTK Bilişim, which quickly evolved into a full-time position.",
+      "Demonstrating strong discipline, I simultaneously completed the intensive Workintech Full-Stack program while actively contributing to my team. This rigorous 960-hour curriculum, guided by live instructors and daily projects, allowed me to master Java, Spring Boot, React, and SQL.",
+      "Currently, I leverage this advanced technical background as a Technical Solutions Engineer for IQCLINIC, diagnosing complex issues and bridging the gap between software solutions and customer success."
+    ],
+    "experience": {
+      "title": "Experience",
+      "company": "MTK Bilişim",
+      "companyPeriod": "Jun 2023 — Present",
+      "items": [
+        {
+          "role": "Technical Solutions Engineer",
+          "period": "Jan 2025 — Present",
+          "description": "Serving as the primary technical bridge between the development team and 100+ clinics using IQCLINIC automation software. Diagnosing complex issues via SQL queries, code-level analysis, and system logs. Translating client feedback into actionable technical improvements."
+        },
+        {
+          "role": "Full Stack Developer",
+          "period": "Sept 2023 — Jan 2025",
+          "description": "Developed a custom Admin Panel (PHP/MySQL) from scratch. Contributed to the full frontend development lifecycle. Maintained and improved internal tools and dashboards."
+        },
+        {
+          "role": "Software Engineer Intern",
+          "period": "Jun 2023 — Sept 2023",
+          "description": "Built web applications using JavaScript, HTML, and CSS. Demonstrated strong learning ability and teamwork, leading to a full-time offer within three months."
+        }
+      ]
+    },
+    "education": {
+      "title": "Education",
+      "items": [
+        {
+          "degree": "Full Stack Web Development",
+          "school": "Workintech",
+          "period": "2025 — 2026",
+          "detail": "6 months intensive · 960 hours · 78 projects"
+        },
+        {
+          "degree": "Computer Engineering",
+          "school": "Adana Alparslan Türkeş Science and Technology University",
+          "period": "2019 — 2024",
+          "detail": "Bachelor's Degree"
+        }
+      ]
+    },
+    "certificates": [
+      "Front End Development — Workintech",
+      "Full Stack Development — Workintech",
+      "Responsive Web Design — Udemy"
+    ],
+    "languages": [
+      {
+        "lang": "Turkish",
+        "level": "Native"
+      },
+      {
+        "lang": "English",
+        "level": "Advanced"
+      },
+      {
+        "lang": "German",
+        "level": "Beginner"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Tech Stack",
+    "subtitle": "Technologies I use to build things.",
+    "categories": {
+      "frontend": {
+        "label": "Frontend",
+        "items": [
+          "JavaScript",
+          "React.js",
+          "Hooks",
+          "Context API",
+          "Redux",
+          "Axios",
+          "HTML",
+          "CSS",
+          "Tailwind CSS"
+        ]
+      },
+      "backend": {
+        "label": "Backend",
+        "items": [
+          "Java",
+          "OOP",
+          "Spring Core",
+          "Spring Boot",
+          "Spring Data JPA",
+          "Spring Security",
+          "Maven",
+          "Design Patterns",
+          ".NET",
+          "PHP",
+          "Python"
+        ]
+      },
+      "database": {
+        "label": "Database",
+        "items": [
+          "SQL",
+          "PostgreSQL",
+          "MySQL"
+        ]
+      },
+      "testing": {
+        "label": "Testing",
+        "items": [
+          "JUnit",
+          "Mockito",
+          "Jest",
+          "Cypress",
+          "Yup"
+        ]
+      },
+      "tools": {
+        "label": "Tools & More",
+        "items": [
+          "Git",
+          "Figma",
+          "Deployment",
+          "Problem Solving",
+          "Algorithms",
+          "Data Structures",
+          "Debugging",
+          "Adobe Photoshop"
+        ]
+      }
+    }
+  },
   "projects": {
     "title": "Projects",
-    "description": "Some of the projects I've developed",
+    "subtitle": "Things I have built and shipped.",
     "list": [
       {
         "id": 1,
-        "title": "E-Commerce",
-        "description": "Modern e-commerce application built with React. Includes product listing, cart management, and user interface.",
-        "image": "https://picsum.photos/600/400?random=1",
-        "tags": ["React", "JavaScript", "CSS"],
-        "github": "https://github.com/kursatakpnr/E-Commerce",
-        "live": "https://github.com/kursatakpnr/E-Commerce"
+        "title": "The Health Store Turkey",
+        "role": "Full Stack Developer",
+        "description": "A comprehensive health products e-commerce platform built from scratch. Features product catalog, admin dashboard, and order management using PHP and MySQL backend.",
+        "tags": [
+          "PHP",
+          "MySQL",
+          "JavaScript",
+          "HTML/CSS"
+        ],
+        "github": null,
+        "live": "https://www.thehealthstoreturkey.com/tr/",
+        "highlight": "Full e-commerce platform with admin panel"
       },
       {
         "id": 2,
-        "title": "Pizza Order App",
-        "description": "Pizza ordering application built with React. Includes customizable pizza options and order form.",
-        "image": "https://picsum.photos/600/400?random=2",
-        "tags": ["React", "JavaScript", "Tailwind CSS"],
-        "github": "https://github.com/kursatakpnr/fsweb-s8-challenge-pizza",
-        "live": "https://github.com/kursatakpnr/fsweb-s8-challenge-pizza"
+        "title": "E-Commerce Website",
+        "role": "Front-End Developer",
+        "description": "Modern e-commerce frontend built with React and connected to a Spring Boot backend API. Includes product filtering, cart management, responsive design, and state management with Redux.",
+        "tags": [
+          "React",
+          "Spring Boot",
+          "Redux",
+          "Axios",
+          "Tailwind CSS"
+        ],
+        "github": "https://github.com/kursatakpnr/E-Commerce",
+        "live": "#",
+        "highlight": "React + Spring Boot full-stack integration"
       },
       {
         "id": 3,
-        "title": "Pizza Website (HTML)",
-        "description": "Pizza restaurant website built with pure HTML and CSS. Responsive design and modern interface.",
-        "image": "https://picsum.photos/600/400?random=3",
-        "tags": ["HTML", "CSS", "Responsive"],
-        "github": "https://github.com/kursatakpnr/fsweb-s4-bonus-challenge-html-pizza",
-        "live": "https://github.com/kursatakpnr/fsweb-s4-bonus-challenge-html-pizza"
+        "title": "Twitter Clone",
+        "role": "Full Stack Developer",
+        "description": "A clone project featuring core Twitter functionalities. Includes tweeting, liking, follow system, and user profiles.",
+        "tags": [
+          "React",
+          "Redux",
+          "Tailwind CSS",
+          "Axios"
+        ],
+        "github": "https://github.com/kursatakpnr/twitter-clone",
+        "live": "#",
+        "highlight": "Twitter-like social media platform"
+      },
+      {
+        "id": 4,
+        "title": "Personal Portfolio",
+        "role": "Full Stack Developer",
+        "description": "The site you are looking at right now. A creative portfolio built with React and Vite, featuring dark/light mode, bilingual support, and a contact form.",
+        "tags": [
+          "React",
+          "Vite",
+          "Tailwind CSS",
+          "Context API"
+        ],
+        "github": "https://github.com/kursatakpnr/FSWeb-Frontend-Challenge",
+        "live": "#",
+        "highlight": "Dark mode + TR/EN language switching"
       }
     ],
-    "viewAll": "View All Projects",
-    "viewCode": "View Code",
+    "viewCode": "Source Code",
     "viewLive": "Live Demo"
   },
   "contact": {
-    "title": "Get In Touch",
-    "description": "Have a project idea? Want to work together? Reach out to me!",
+    "title": "Let's Connect",
+    "subtitle": "Got a project idea, a job opportunity, or just want to say hello?",
+    "email": "akpinarkursat@outlook.com",
+    "phone": "+90 552 535 33 04",
+    "location": "Mersin, Turkey",
     "form": {
       "name": "Your Name",
-      "email": "Your Email",
-      "message": "Your Message",
-      "submit": "Send",
+      "email": "Email Address",
+      "message": "What's on your mind?",
+      "submit": "Send Message",
       "sending": "Sending...",
-      "success": "Your message has been sent successfully!",
-      "error": "An error occurred. Please try again."
+      "success": "Message sent! I will get back to you soon.",
+      "error": "Something went wrong. Please try again."
     }
   },
   "footer": {
-    "copyright": "© 2026 Kürşat Akpınar. All rights reserved.",
-    "madeWith": "Made with ❤️ using React"
+    "copyright": "© 2025 Kürşat Akpınar",
+    "tagline": "Built with React + Tailwind CSS",
+    "madeWith": "Crafted with care in Mersin"
   },
   "theme": {
-    "light": "Light Theme",
-    "dark": "Dark Theme"
+    "light": "Light",
+    "dark": "Dark"
   },
   "language": {
-    "tr": "Türkçe",
-    "en": "English"
+    "tr": "TR",
+    "en": "EN"
   }
 }

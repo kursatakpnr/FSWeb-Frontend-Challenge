@@ -9,41 +9,43 @@ body {
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
   line-height: 1.6;
   min-height: 100vh;
-  background-color: #f4f4f4;
+  background-color: #fafafa;
   color: #1f2937;
   transition: background-color 0.3s ease, color 0.3s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 /* Dark Mode */
 body.dark {
-  background-color: #252128;
-  color: #ffffff;
+  background-color: #0a0a14;
+  color: #e5e7eb;
 }
 
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #f4f4f4;
+  background: transparent;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #4338ca;
-  border-radius: 4px;
+  background: #c7d2fe;
+  border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #3730a3;
-}
-
-body.dark ::-webkit-scrollbar-track {
-  background: #1a1a2e;
+  background: #818cf8;
 }
 
 body.dark ::-webkit-scrollbar-thumb {
-  background: #6366f1;
+  background: #1e1b4b;
+}
+
+body.dark ::-webkit-scrollbar-thumb:hover {
+  background: #4f46e5;
 }
 
 /* Selection Color */
@@ -54,4 +56,14 @@ body.dark ::-webkit-scrollbar-thumb {
 
 body.dark ::selection {
   background-color: #6366f1;
+}
+
+/* Mono font for accents */
+.font-mono {
+  font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', 'Consolas', monospace;
+}
+
+/* Smooth section transitions */
+section {
+  position: relative;
 }
